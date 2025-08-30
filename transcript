@@ -1,0 +1,514 @@
+# Compile of controller.sv was successful.
+# Compile of testbench.sv was successful.
+# Compile of top.sv was successful.
+# 3 compiles, 0 failed with no errors.
+vsim work.testbench -voptargs=+acc
+# vsim work.testbench -voptargs="+acc" 
+# Start time: 19:04:23 on Dec 04,2024
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+add wave -position end  sim:/testbench/dut/memory/clk
+add wave -position end  sim:/testbench/dut/memory/reset
+add wave -position end  sim:/testbench/dut/processor/datapath/PC
+add wave -position end  sim:/testbench/dut/processor/datapath/Instr
+add wave -position end  sim:/testbench/dut/processor/datapath/SrcA
+add wave -position end  sim:/testbench/dut/processor/datapath/SrcB
+add wave -position end  sim:/testbench/dut/processor/datapath/ALUResult
+add wave -position end  sim:/testbench/dut/processor/datapath/Adr
+add wave -position end  sim:/testbench/dut/processor/datapath/WriteData
+add wave -position end  sim:/testbench/dut/processor/MemWrite
+add wave -position end  sim:/testbench/dut/processor/controller/immsrc
+add wave -position end  sim:/testbench/dut/processor/controller/alusrca
+add wave -position end  sim:/testbench/dut/processor/controller/alusrcb
+add wave -position end  sim:/testbench/dut/processor/controller/resultsrc
+add wave -position end  sim:/testbench/dut/processor/controller/adrsrc
+add wave -position end  sim:/testbench/dut/processor/controller/alucontrol
+add wave -position end  sim:/testbench/dut/processor/controller/irwrite
+add wave -position end  sim:/testbench/dut/processor/controller/pcwrite
+add wave -position end  sim:/testbench/dut/processor/controller/regwrite
+add wave -position end  sim:/testbench/dut/processor/controller/memwrite
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 555 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+add wave -position 4  sim:/testbench/dut/processor/datapath/Result
+add wave -position 4  sim:/testbench/dut/processor/datapath/PCNext
+run 1000
+# Compile of controller.sv was successful.
+# Compile of testbench.sv was successful.
+# Compile of top.sv failed with 2 errors.
+# 3 compiles, 1 failed with 2 errors.
+# Compile of controller.sv was successful.
+# Compile of testbench.sv was successful.
+# Compile of top.sv was successful.
+# 3 compiles, 0 failed with no errors.
+# Compile of controller.sv was successful.
+# Compile of testbench.sv was successful.
+# Compile of top.sv was successful.
+# 3 compiles, 0 failed with no errors.
+# Load canceled
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+# Warning in wave window restart: (vish-4014) No objects found matching '/testbench/dut/processor/datapath/PCNext'. 
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 555 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+add wave -position 4  sim:/testbench/dut/processor/controller/mainfsm/state
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 555 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+# Causality operation skipped due to absence of debug database file
+add wave -position end  sim:/testbench/dut/processor/datapath/mux3C/WIDTH
+add wave -position end  sim:/testbench/dut/processor/datapath/mux3C/d0
+add wave -position end  sim:/testbench/dut/processor/datapath/mux3C/d1
+add wave -position end  sim:/testbench/dut/processor/datapath/mux3C/d2
+add wave -position end  sim:/testbench/dut/processor/datapath/mux3C/s
+add wave -position end  sim:/testbench/dut/processor/datapath/mux3C/y
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 555 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+add wave -position end sim:/testbench/dut/processor/datapath/floprD/*
+add wave -position end sim:/testbench/dut/processor/datapath/alu/*
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 555 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+add wave -position end  sim:/testbench/dut/processor/datapath/mux3B/WIDTH
+add wave -position end  sim:/testbench/dut/processor/datapath/mux3B/d0
+add wave -position end  sim:/testbench/dut/processor/datapath/mux3B/d1
+add wave -position end  sim:/testbench/dut/processor/datapath/mux3B/d2
+add wave -position end  sim:/testbench/dut/processor/datapath/mux3B/s
+add wave -position end  sim:/testbench/dut/processor/datapath/mux3B/y
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 555 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+add wave -position end sim:/testbench/dut/processor/datapath/floprB/*
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 555 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+add wave -position end  sim:/testbench/dut/processor/datapath/regfile/clk
+add wave -position end  sim:/testbench/dut/processor/datapath/regfile/WE3
+add wave -position end  sim:/testbench/dut/processor/datapath/regfile/A1
+add wave -position end  sim:/testbench/dut/processor/datapath/regfile/A2
+add wave -position end  sim:/testbench/dut/processor/datapath/regfile/A3
+add wave -position end  sim:/testbench/dut/processor/datapath/regfile/WD3
+add wave -position end  sim:/testbench/dut/processor/datapath/regfile/RD1
+add wave -position end  sim:/testbench/dut/processor/datapath/regfile/RD2
+add wave -position end  sim:/testbench/dut/processor/datapath/regfile/rf
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 555 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+add wave -position end sim:/testbench/dut/processor/datapath/alu/#ASSIGN#184/*
+add wave -position end  sim:/testbench/dut/processor/datapath/extend/Instr
+add wave -position end  sim:/testbench/dut/processor/datapath/extend/ImmSrc
+add wave -position end  sim:/testbench/dut/processor/datapath/extend/ImmExt
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 555 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+# Compile of controller.sv was successful.
+# Compile of testbench.sv was successful.
+# Compile of top.sv was successful.
+# 3 compiles, 0 failed with no errors.
+run 1000
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 685 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+add wave -position 2  sim:/testbench/dut/processor/Instr
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 685 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+# Compile of controller.sv was successful.
+# Compile of testbench.sv was successful.
+# Compile of top.sv was successful.
+# 3 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 685 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+# Compile of controller.sv was successful.
+# Compile of testbench.sv was successful.
+# Compile of top.sv was successful.
+# 3 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 1000
+# Simulation failed
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(33)
+#    Time: 685 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 33
+# Compile of controller.sv was successful.
+# Compile of testbench.sv was successful.
+# Compile of top.sv was successful.
+# 3 compiles, 0 failed with no errors.
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 1000
+# Simulation succeeded
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(30)
+#    Time: 685 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 30
+run 2000
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 2000
+# Simulation succeeded
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(30)
+#    Time: 685 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 30
+add wave  \
+sim:/testbench/dut/clk \
+sim:/testbench/dut/reset
+add wave -position end  sim:/testbench/dut/processor/datapath/PC
+add wave -position end  sim:/testbench/dut/processor/datapath/Instr
+add wave -position end  sim:/testbench/dut/processor/controller/mainfsm/state
+add wave -position end  sim:/testbench/dut/processor/datapath/SrcA
+add wave -position end  sim:/testbench/dut/processor/datapath/SrcB
+add wave -position end  sim:/testbench/dut/processor/datapath/ALUResult
+add wave -position end  sim:/testbench/dut/processor/datapath/Adr
+add wave -position end  sim:/testbench/dut/processor/datapath/WriteData
+add wave -position end  sim:/testbench/dut/processor/MemWrite
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.memory(fast)
+# Loading work.processor(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.controller(fast)
+# Loading work.mainFSM(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+run 2000
+# Simulation succeeded
+# ** Note: $stop    : C:/Users/gdavis/Desktop/gd_lab11/testbench.sv(30)
+#    Time: 685 ns  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/gdavis/Desktop/gd_lab11/testbench.sv line 30
+run 3000
